@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T07:54:40.682Z",
+  "lastUpdated": "2026-12-27T07:54:59.034Z",
   "keywords": [
     "锂电池材料",
     "固态电池",
@@ -23,6 +23,273 @@
     "能源杂志"
   ],
   "articles": [
+    {
+      "id": "gn-jl104e",
+      "title": "卫蓝新能源Pre-IPO募资20亿，固态电池量产提速 - 汽车之家",
+      "summary": "卫蓝新能源Pre-IPO募资20亿，固态电池量产提速 汽车之家",
+      "source": "汽车之家",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GQzNqWmpvRWpSWUtCNDg0dXBGRVNRbmR5aVJuTGxidnZyQVF2amhDdHA3U3NKc2xidXVsdURVTVc1UzBoNGR0OHRkZk1TTWV6enkzSW44c18wZGswQ003Vi1tSExtRS01Z3pR?oc=5",
+      "publishedAt": "2026-12-27",
+      "keywords": [
+        "固态电池"
+      ],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "主要事件": "卫蓝新能源Pre-IPO募资20亿，固态电池量产提速 - 汽"
+      }
+    },
+    {
+      "id": "gn-jqey7c",
+      "title": "【视频】21款奇瑞小蚂蚁蚁炫版磷酸铁锂 - 汽车之家",
+      "summary": "【视频】21款奇瑞小蚂蚁蚁炫版磷酸铁锂 汽车之家",
+      "source": "汽车之家",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zdnk2WThPUEZIWjJYMGsxM1paUkUwY21hNUJNTzVEek11TlZZb3BJQVBNWFdCM1k2UEtSbjFWU3ZDbjBmV3FTYVBGb0tnSE81SFNQdlNXaEdiTlZ2N1hTc1J2eF8ydTZhQ0xN?oc=5",
+      "publishedAt": "2026-12-27",
+      "keywords": [
+        "磷酸铁锂"
+      ],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "主要事件": "【视频】21款奇瑞小蚂蚁蚁炫版磷酸铁锂 - 汽车之家"
+      }
+    },
+    {
+      "id": "gn-yptoq0",
+      "title": "奇瑞新能源：网上流传多项事故图片不实 有AI造假嫌疑 - 搜狐网",
+      "summary": "奇瑞新能源：网上流传多项事故图片不实 有AI造假嫌疑 搜狐网",
+      "source": "综合来源",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQlRVd3M4aFF4R2hrZ2hJWDVwRnF6d3NnLTNIMDN0SXc0bkxxcHUxcGZHR0x5WXZBQVByNzNNMzF5bUVLR0hFYzVtbkdTUU1tVUg2aEM4MEdLMGY0MGVBZG5ZeGtVV2JzS1NqSzJCS2lMQldJRndBcElqaDQ2Z093MTExX2RDdWxn?oc=5",
+      "publishedAt": "2026-12-27",
+      "keywords": [
+        "新能源事故"
+      ],
+      "category": "安全事件",
+      "importance": "high",
+      "tags": {
+        "主要事件": "奇瑞新能源：网上流传多项事故图片不实 有AI造假嫌疑 - 搜"
+      }
+    },
+    {
+      "id": "rss-6kuajp",
+      "title": "深圳地铁 10 号线乘客充电宝冒烟，官方通报无人员受伤",
+      "summary": "IT之家 12 月 27 日消息，深圳地铁今日发布运营事件通报，12 月 27 日 11 时 25 分，10 号线有乘客的充电宝在列车上冒烟，经处置现已恢复正常，事件中无人员受伤。据官方公布信息，深圳地铁同时提醒，遇突发事件时，切勿恐慌，请听从车站工作人员指引；如需帮助，可联系车站工作人员。深圳地铁此前通报过类似事件。据IT之家 2024 年 11 月 11 日报道，11 月 10 日 21 时 44 分，6 号线一辆列车内有乘客的充电宝发生自燃，经工作人员紧急处置后现场已恢复正常，事件中无人员受伤，未对其他列车运行造成影响。",
+      "source": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/048/151.htm",
+      "publishedAt": "2026-12-27",
+      "keywords": [],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "地点": "深圳",
+        "主要事件": "深圳地铁 10 号线乘客充电宝冒烟，官方通报无人员受伤"
+      }
+    },
+    {
+      "id": "rss-7idqqq",
+      "title": "挑战深圳–南宁全程 0 补能：鸿蒙智行享界 V8 纯电续航首测直播定档 12 月 28 日",
+      "summary": "IT之家 12 月 27 日消息，鸿蒙智行官方今日宣布，享界 V8 纯电续航首测直播定档 12 月 28 日 11:00 举行，将挑战深圳–南宁全程 0 补能。享界 V8 发布于今年 11 月，分增程版和纯电版，售价 31.98 万-42.98 万元起。其中，纯电版搭载 120 kWh 电池，CLTC 续航最高 830km；增程版提供 56kWh 与 75.4kWh 两种电池规格，CLTC 综合续航超 1400km（四驱版 1365km）。深圳 — 南宁高速公路简称“深南高速”，是中国境内连接广东省深圳市和广西壮族自治区南宁市的高速公路，东起深圳市，向西跨越珠江口，沿伶仃洋通道西延线延伸，途经",
+      "source": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/048/132.htm",
+      "publishedAt": "2026-12-27",
+      "keywords": [],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "地点": "深圳、中国",
+        "主要事件": "挑战深圳–南宁全程 0 补能：鸿蒙智行享界 V8 纯电续航首"
+      }
+    },
+    {
+      "id": "rss-8ggzj4",
+      "title": "达尔优推出暴风 3 V2 头戴式耳机：53mm 振膜、30000mm³ 独立腔体，259 元",
+      "summary": "IT之家 12 月 27 日消息，达尔优现已在京东上架暴风 3 V2 头戴式耳机，该产品主打“30000mm³ 独立腔体”设计，提供 FPS 赛事选手特调音效，定价为 259 元。该耳机提供曜黑、赤红、紫金与墨玉四种配色，采用铝合金框架头梁搭配类蛋白皮耳罩，机身重量约 320g（不含麦克风），并配备可自动对位的磁吸无线充电底座。该耳机搭载 53mm 振膜与钕铁硼磁铁驱动单元，结合复合 PET 多层振膜与 30000mm³ 独立腔体，内部采用四腔体分层导流设计以辅助频段分离。音频处理部分集成 C-Media 定制芯片与 DMA 2.0 技术，支持多功能定制驱动、DMA 达尔优大师音效、自定义 E",
+      "source": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/048/112.htm",
+      "publishedAt": "2026-12-27",
+      "keywords": [],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "主要事件": "达尔优推出暴风 3 V2 头戴式耳机：53mm 振膜、300"
+      }
+    },
+    {
+      "id": "rss-8vv858",
+      "title": "复刻第五代换电站造型：699 元蔚来推出 250W 多口桌充，5C+1A、自带彩屏、还可联动车模",
+      "summary": "IT之家 12 月 27 日消息，蔚来现已在其 App 和小程序商城上架第五代换电站桌面充电器（NIO Power Swap Station Desktop Charger），该产品最大的特色是采用蔚来汽车换电站造型，提供 5C+1A 规格，还带有 TFT 彩屏，预售价为 699 元。该产品正面带有蔚来发光品牌标识、显示屏位于“换电站”入口顶部，产品还适配 1:64 比例车模。将车模放入换电站入口，车模氛围灯便会自动点亮；取出车模后，氛围灯自动熄灭。在充电能力方面，产品采用 5C+1A 接口配置，包括 5 个 USB-C 接口和 1 个 USB-A 接口，最大总输出功率达到 250W。其中，U",
+      "source": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/048/105.htm",
+      "publishedAt": "2026-12-27",
+      "keywords": [],
+      "category": "储能应用",
+      "importance": "medium",
+      "tags": {
+        "涉及企业": [
+          "蔚来"
+        ],
+        "主要事件": "复刻第五代换电站造型：699 元蔚来推出 250W 多口桌充"
+      }
+    },
+    {
+      "id": "rss-8wf0ql",
+      "title": "“史上最强荣耀 X 系列”：荣耀 X90 Pro Max 手机定档 1 月 4 日发布",
+      "summary": "IT之家 12 月 27 日消息，荣耀手机官方今日宣布，荣耀 X90 Pro Max 手机将于 1 月 4 日 14:30 发布。根据官方此前预热，荣耀 X90 Pro Max 手机拥有全新配色，包括年年有鱼、月影白和幻夜黑。官方表示，新配色升级微透镜悬浮成像工艺，可以让掌中锦鲤光随影动，栩栩如生。根据荣耀官方说法，这款新机是“史上最强荣耀 X 系列”。博主 @体验more 爆料，荣耀 X90 Pro Max 采用微阔屏设计，屏幕比例是 18.8:9（6.96 英寸 2760*1320p 分辨率）。博主 @熊猫很禿然 爆料，该机内置 13500mAh 电池，支持 90W 快充，还将搭载天玑 7",
+      "source": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/048/104.htm",
+      "publishedAt": "2026-12-27",
+      "keywords": [],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "主要事件": "“史上最强荣耀 X 系列”：荣耀 X90 Pro Max 手"
+      }
+    },
+    {
+      "id": "rss-ypn5f9",
+      "title": "26年320倍，马斯克的最大对手被卖了",
+      "summary": "本文来自微信公众号： 投中网 ，作者：陶辉东，编辑：王庆武，题图来自：AI生成2026年年底，SpaceX难得在华盛顿吃了一次闭门羹。事情是这样的，几个月前，一笔价值约80亿美元（约536亿人民币）的并购案被提交美国联邦通信委员会（FCC）审查。SpaceX很快联合正在被亚马逊收购的老牌卫星运营商Globalstar、频谱持有商Ligado递出阻击信，要求监管机构暂缓放行或附加严苛条件。但FCC没有站在巨头们这边，近日宣布批准交易，驳回全部反对诉求，且未附加任何限制交易的新条款。FCC给出的理由很直白：卫星网络赛道需要强有力的竞争者。让SpaceX坐不住的这笔交易，是火箭实验室（Rocket ",
+      "source": "虎嗅",
+      "sourceUrl": "https://www.huxiu.com/article/4917373.html?f=rss",
+      "publishedAt": "2026-12-27",
+      "keywords": [],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "地点": "美国",
+        "主要事件": "26年320倍，马斯克的最大对手被卖了"
+      }
+    },
+    {
+      "id": "rss-8dbk9f",
+      "title": "算力基建大变局，AI竞赛迎来新拐点？",
+      "summary": "本文来自微信公众号： 硅碳变量 ，作者：温宁前几日，美国科技倡导组织“美国优势项目”（American Edge Project）发布报告，称美国在人工智能领域对中国的领先只剩算力一项。然而，这仅剩的优势可能也要消失了。过去几个月，美国各地的大型数据中心项目接连被按下暂停键。如黑石旗下的数据中心运营商QTS叫停了威廉王子县的“Digital Gateway”项目，该项目曾号称要建成全球最大的数据中心园区；亚马逊10月20日撤销了在弗吉尼亚州劳登县建设四座数据中心的方案，它此前已花4.27亿美元买下相应土地。据标普全球统计，美国已有182个数据中心项目被延期或取消。当AI基建的跃进不断挤占民众生",
+      "source": "虎嗅",
+      "sourceUrl": "https://www.huxiu.com/article/4917337.html?f=rss",
+      "publishedAt": "2026-12-27",
+      "keywords": [
+        "储能"
+      ],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "地点": "中国、美国",
+        "主要事件": "算力基建大变局，AI竞赛迎来新拐点？"
+      }
+    },
+    {
+      "id": "rss-3imx1w",
+      "title": "亏损中的经纬恒润，再拓印度市场",
+      "summary": "本文来自微信公众号： 经观感知 ，作者：DongX12月25日，经纬恒润（688326.SH）与印度汽车零部件集团Spark Minda旗下旗舰企业Minda Corporation签署框架合作协议，计划共同开拓印度乘用车及商用车市场。根据Minda Corporation向印度证券交易所提交的公告，合作范围包括汽车网联、车身及舒适性电子、先进驾驶辅助系统（ADAS）以及电动汽车相关技术。双方希望结合经纬恒润的汽车电子技术能力与Spark Minda在印度已有的产业基础，满足当地整车厂需求，并推进产品本地化。目前，双方尚未披露具体客户、量产订单、项目金额及实施时间表。公告中的股权比例、交易对价",
+      "source": "虎嗅",
+      "sourceUrl": "https://www.huxiu.com/article/4917327.html?f=rss",
+      "publishedAt": "2026-12-27",
+      "keywords": [],
+      "category": "市场动态",
+      "importance": "medium",
+      "tags": {
+        "主要事件": "亏损中的经纬恒润，再拓印度市场"
+      }
+    },
+    {
+      "id": "gn-kyl3o4",
+      "title": "中创新航自贡基地首批储能电芯正式下线 - 自贡网",
+      "summary": "中创新航自贡基地首批储能电芯正式下线 自贡网",
+      "source": "综合来源",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBT0RRcGI0bGlRUUZUTndLR2JCVVlreE05eVNIODA4MXVoYVBnb25obWMzeWI1Zm5BSy1LT0Z2aThrVXJnLW9vLWdTUGdzZ21VWkE?oc=5",
+      "publishedAt": "2026-12-26",
+      "keywords": [
+        "锂电池材料"
+      ],
+      "category": "技术突破",
+      "importance": "medium",
+      "tags": {
+        "涉及企业": [
+          "中创新航"
+        ],
+        "主要事件": "中创新航自贡基地首批储能电芯正式下线 - 自贡网"
+      }
+    },
+    {
+      "id": "gn-hs088y",
+      "title": "固态电池独角兽，完成约20亿元Pre-IPO轮融资 - 搜狐网",
+      "summary": "固态电池独角兽，完成约20亿元Pre-IPO轮融资 搜狐网",
+      "source": "综合来源",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObWFLVjJJZjZoN05QeFJkQ3psbDNTblFGZDRrQnBrLWlzZHZkZ3VHQUEwVi14SmQ0akE5bXJsSWZqR2VhWW9IQnNLS0RBclh5WTN6NE52QUtfZVBXbE1pcmNaUUJsR3hYMWNOc19XM1RuczYwTVQ1WkU1VjBJbFgyQ21aSk5fU1p1SWxoSg?oc=5",
+      "publishedAt": "2026-12-26",
+      "keywords": [
+        "固态电池"
+      ],
+      "category": "资本动态",
+      "importance": "medium",
+      "tags": {
+        "主要事件": "固态电池独角兽，完成约20亿元Pre-IPO轮融资 - 搜狐"
+      }
+    },
+    {
+      "id": "gn-mu11eq",
+      "title": "2026性能车超快充购车成本全解析：兆瓦闪充车型多少钱？落地价与补贴+FAQ - 新浪网",
+      "summary": "2026性能车超快充购车成本全解析：兆瓦闪充车型多少钱？落地价与补贴+FAQ 新浪网",
+      "source": "综合来源",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vcGl3TUFRNXJtcEtiYXk0M1NqUUk4WC0tUUJTa3dGOWpPNmQzbXNXRlAyS1dvb1hsSjZDSktiNi1IdUNvSXhzM19qWkVWcUFqQW9Zd1VHV3NFQm5OeVVV?oc=5",
+      "publishedAt": "2026-12-26",
+      "keywords": [
+        "快充技术"
+      ],
+      "category": "政策法规",
+      "importance": "medium",
+      "tags": {
+        "主要事件": "2026性能车超快充购车成本全解析：兆瓦闪充车型多少钱？落地"
+      }
+    },
+    {
+      "id": "gn-u1e4ww",
+      "title": "全球储能竞速，中国企业优势何在？ - 中国新闻网",
+      "summary": "全球储能竞速，中国企业优势何在？ 中国新闻网",
+      "source": "综合来源",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XcDR5U1Q4LUtQOXB4ME5aRTVOd1Rmb3ZoSGVHbUJuNjhXOGdYYWZvUzZvRk5KTm1wR1BoVS0wSGY3Vkpmb0ZjNnk5Mm5QZUNBbFpEeFVFTnk0akJleVo1a1dqaV9IRVZ1?oc=5",
+      "publishedAt": "2026-12-26",
+      "keywords": [
+        "储能"
+      ],
+      "category": "储能应用",
+      "importance": "high",
+      "tags": {
+        "地点": "中国",
+        "主要事件": "全球储能竞速，中国企业优势何在？ - 中国新闻网"
+      }
+    },
+    {
+      "id": "gn-w36rr1",
+      "title": "我国首个“压缩空气+锂电池”组合式储能项目通过冬季满负荷循环验证 - 大河财立方",
+      "summary": "我国首个“压缩空气+锂电池”组合式储能项目通过冬季满负荷循环验证 大河财立方",
+      "source": "综合来源",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lQmNuMDcyaWd5czlPREhPUHVoWDdGbm1RUGpYM0wyclFjaXlaRkU2amNNbnRnQ0ZLdXIzU0NuVml1QkNkZnNKQ3pDVGgzMFVNeWlV?oc=5",
+      "publishedAt": "2026-12-26",
+      "keywords": [
+        "储能"
+      ],
+      "category": "储能应用",
+      "importance": "medium",
+      "tags": {
+        "主要事件": "我国首个“压缩空气+锂电池”组合式储能项目通过冬季满负荷循环"
+      }
+    },
+    {
+      "id": "rss-6mdrtc",
+      "title": "解锁跨年关键词（2026―2027）",
+      "summary": "本文来自微信公众号： 企业管理杂志 ，作者：企业管理杂志，原文标题：《解锁跨年关键词（2026―2027）| 《企业管理》杂志新年特稿（下）》万象更新，一元复始。2026年的日历翻至末页，2027年翩然而至。回望去岁，在“十五五”规划开局之年，企业界于时代浪潮中未曾停步，立足新的起跑线，重新校准航向。本期新年特辑撷取八个关键词，既回顾过去一年企业在诸多领域的探索与突破，也前瞻新一年的趋势与机遇，冀望以小见大，勾画企业发展的当下与远方。愿每一位企业人以定力应变局、以创新开新局，在时代答卷上写下属于自己的答案。——《企业管理》杂志采编中心企业管理跨年关键词韬式突围减压经济新质赛道投资于人人机融合出",
+      "source": "虎嗅",
+      "sourceUrl": "https://www.huxiu.com/article/4917301.html?f=rss",
+      "publishedAt": "2026-12-26",
+      "keywords": [],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "主要事件": "解锁跨年关键词（2026―2027）"
+      }
+    },
     {
       "id": "gn-h6jpmn",
       "title": "MG4半固态电池值得买吗？10万级唯一量产半固态，3个维度说清+FAQ - 新浪网",
@@ -36233,6 +36500,23 @@
       "importance": "medium",
       "tags": {
         "主要事件": "商务部等 9 部门发文活跃县域消费，大力支持新能源汽车、绿色"
+      }
+    },
+    {
+      "id": "gn-lp6cpq",
+      "title": "氢能公司参编的《中国氢能发展报告（2026）》正式发布 - 国家能源集团",
+      "summary": "氢能公司参编的《中国氢能发展报告（2026）》正式发布 国家能源集团",
+      "source": "综合来源",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTGMxVDNycGZaMEJvMTBYSnNMdWN2OXVnek5hREp6dTFxOTloNGdXRG1vejJfQzVsUG1iMWdwcXJILXJUeUcwOGNqdG5lZXdkTmZFTUVBLUs1TmpjaVdPaVZNcE4tMERORE50T29yYWZ4dkNXRVJROVJWUWg0bGVjbVphQ1JWWEVldkQtY1pn?oc=5",
+      "publishedAt": "2026-08-17",
+      "keywords": [
+        "氢能"
+      ],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "地点": "中国",
+        "主要事件": "氢能公司参编的《中国氢能发展报告（2026）》正式发布 - "
       }
     },
     {
