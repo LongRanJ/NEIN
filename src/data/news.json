@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T08:54:10.825Z",
+  "lastUpdated": "2026-12-30T08:45:41.091Z",
   "keywords": [
     "锂电池材料",
     "固态电池",
@@ -23,6 +23,368 @@
     "能源杂志"
   ],
   "articles": [
+    {
+      "id": "gn-2of55k",
+      "title": "【券商聚焦】华创证券：电力设备及新能源维持推荐，关注固态电池工程化_滚动新闻_财经 - 证券之星",
+      "summary": "【券商聚焦】华创证券：电力设备及新能源维持推荐，关注固态电池工程化_滚动新闻_财经 证券之星",
+      "source": "综合来源",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EQ19HVTFqZkNyUHdxeXpjTDQ5TU1zaDdsYlpDTk9zdzhBYnVQS19FZmdMbHp3aDJLTWhmdlFtMFQ0eWljM0lVQUxrV2RFMHlVeWlXaUt6eHNVbDQ2S1ZuLQ?oc=5",
+      "publishedAt": "2026-12-30",
+      "keywords": [
+        "固态电池"
+      ],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "主要事件": "【券商聚焦】华创证券：电力设备及新能源维持推荐，关注固态电池"
+      }
+    },
+    {
+      "id": "gn-erjty",
+      "title": "新能源车迎重磅新政，电池板块冲高！宁德时代涨超4%重回万亿市值，电池ETF汇添富(159796)指数涨超2%，资金强势涌入500万元！ - Jiemian.com",
+      "summary": "新能源车迎重磅新政，电池板块冲高！宁德时代涨超4%重回万亿市值，电池ETF汇添富(159796)指数涨超2%，资金强势涌入500万元！ Jiemian.com",
+      "source": "综合来源",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Ra2lRR3dBYmQyOGJWTXg2VUJoNm81STVwczlQeXpZdHFHak9BbDNkMGxiVExIZkxvU2o4QzF2ck94eGlFTWc0aTllcUFrcWF4RTc3eUdvdTY?oc=5",
+      "publishedAt": "2026-12-30",
+      "keywords": [
+        "固态电池"
+      ],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "涉及企业": [
+          "宁德时代"
+        ],
+        "主要事件": "新能源车迎重磅新政，电池板块冲高！宁德时代涨超4%重回万亿市"
+      }
+    },
+    {
+      "id": "gn-rq1ld2",
+      "title": "清陶固态电池西南产业基地二期2027年1 月投产 - 盖世汽车",
+      "summary": "清陶固态电池西南产业基地二期2027年1 月投产 盖世汽车",
+      "source": "综合来源",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vdDdqTGxJNTRMb1ZYOTFuNVlhOGlHOFVfVExCWnU4ODBmczcxSENaTE1TVE5uQ2trZHF5ME5xTXdZbFFpQkFOOHpzMlJZcnRr?oc=5",
+      "publishedAt": "2026-12-30",
+      "keywords": [
+        "固态电池"
+      ],
+      "category": "产能布局",
+      "importance": "medium",
+      "tags": {
+        "主要事件": "清陶固态电池西南产业基地二期2027年1 月投产 - 盖世汽"
+      }
+    },
+    {
+      "id": "gn-enzl6c",
+      "title": "快充会伤电池吗？实测数据与技术真相：手机与电动车各推荐3类充电方案+FAQ - 新浪网",
+      "summary": "快充会伤电池吗？实测数据与技术真相：手机与电动车各推荐3类充电方案+FAQ 新浪网",
+      "source": "综合来源",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6Rzc0QURHZ0tYc1RyazdnQkp2V2kzMEM2MDRIaHAwM3M4TnBjRUhEU296YnhhR3FQb05lZFVHYlhJVDJtejZDSld6ZHVEQTNzWGF3NHpMOXNIUGkwaW51NmZieUh4NzZwNzRnWnBySy1odw?oc=5",
+      "publishedAt": "2026-12-30",
+      "keywords": [
+        "快充技术"
+      ],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "主要事件": "快充会伤电池吗？实测数据与技术真相：手机与电动车各推荐3类充"
+      }
+    },
+    {
+      "id": "gn-zs5ez",
+      "title": "甘肃张掖：储能电站助力绿电外送-中新网甘肃 - 中国新闻网",
+      "summary": "甘肃张掖：储能电站助力绿电外送-中新网甘肃 中国新闻网",
+      "source": "综合来源",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Hb0FvMFJFaUhYUHI0amx1aVNXaHYza0FXc08yanBkYWtKdUFYTWlBVDBSTDMtM0FRVXQ3UjBQeV9vYmNuRzFCeTQyaUYxT3Ewd2dUemFiMTBYaE02Q2ZvcU9WTUcyb2dFYTRUUg?oc=5",
+      "publishedAt": "2026-12-30",
+      "keywords": [
+        "储能"
+      ],
+      "category": "储能应用",
+      "importance": "medium",
+      "tags": {
+        "地点": "中国",
+        "主要事件": "甘肃张掖：储能电站助力绿电外送-中新网甘肃 - 中国新闻网"
+      }
+    },
+    {
+      "id": "gn-t78v18",
+      "title": "河南济源：新能源产线加紧生产 储能产品走向海外 - 东盟头条",
+      "summary": "河南济源：新能源产线加紧生产 储能产品走向海外 东盟头条",
+      "source": "综合来源",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UYnRxZVNBZUhqT3prbkltUkl1OTNtLVhxbDRkR1J1b0NHaGFaVmgzckVRVEFNWVN1MXI1Rk91T2F6X0VTYlR3WkREUQ?oc=5",
+      "publishedAt": "2026-12-30",
+      "keywords": [
+        "储能"
+      ],
+      "category": "储能应用",
+      "importance": "medium",
+      "tags": {
+        "主要事件": "河南济源：新能源产线加紧生产 储能产品走向海外 - 东盟头条"
+      }
+    },
+    {
+      "id": "gn-lf65fd",
+      "title": "津荣天宇：新能源储能业务聚焦通信基站智慧用能_公司新闻 - 证券之星",
+      "summary": "津荣天宇：新能源储能业务聚焦通信基站智慧用能_公司新闻 证券之星",
+      "source": "综合来源",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EREhlSC1haDg4VDhRZXJvYlpNaUVDTTBCZlV4VlgwNDhUbzZHYnlfSHBfUlZWa3JJS3g0aEU5LTlYaWxpeWRyUXVucVp5V09GQlZBZDF2Z01sSHVwQjhjZWpR?oc=5",
+      "publishedAt": "2026-12-30",
+      "keywords": [
+        "储能"
+      ],
+      "category": "储能应用",
+      "importance": "medium",
+      "tags": {
+        "主要事件": "津荣天宇：新能源储能业务聚焦通信基站智慧用能_公司新闻 - "
+      }
+    },
+    {
+      "id": "gn-vs8dnu",
+      "title": "电投绿能：国家将氢能列为未来产业和新的经济增长点 产业未来发展空间广阔 - 上海有色金属网",
+      "summary": "电投绿能：国家将氢能列为未来产业和新的经济增长点 产业未来发展空间广阔 上海有色金属网",
+      "source": "综合来源",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VVkdJWm4yY1ZmWFRsb1loVDZlNGJLVlphVUxlbmE5Z0xIQ2F0Ums2OHI4VmNMOFRxU3E2dlR5d3ZqTTlQT010c09SMkRGLXh4T1l5R21GTjFZYkRaRVAycUhfRmxZNVJZcHFyNEV2blo5QQ?oc=5",
+      "publishedAt": "2026-12-30",
+      "keywords": [
+        "氢能"
+      ],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "地点": "上海",
+        "主要事件": "电投绿能：国家将氢能列为未来产业和新的经济增长点 产业未来发"
+      }
+    },
+    {
+      "id": "rss-6jmb6a",
+      "title": "国轩高科与零跑汽车签署 3 年 100GWh 电池战略合作协议，此前 6 年累计交付超 50GWh",
+      "summary": "IT之家 12 月 30 日消息，据财联社报道，12 月 29 日，零跑汽车创始人、董事长朱江明现身国轩高科南京生产基地，与国轩高科董事长李缜共同出席“第一亿支电芯”交付仪式，双方还同步签署了三年 100GWh 电池战略合作协议。国轩高科执行总裁王启岁在交付仪式上称，6 年来，国轩电芯已配套零跑 70 万辆整车，累计交付电量超 50GWh，2026 年单年交付电量首次突破 20GWh。据IT之家此前报道，零跑汽车创始人、董事长兼首席执行官朱江明 12 月 28 日宣布零跑今年完成了百万销量目标，争取 2027 年实现 140 万辆的销量目标。延伸阅读此次协议的 100GWh 为未来三年目标量，",
+      "source": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/049/818.htm",
+      "publishedAt": "2026-12-30",
+      "keywords": [
+        "磷酸铁锂"
+      ],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "地点": "南京",
+        "涉及企业": [
+          "国轩高科"
+        ],
+        "主要事件": "国轩高科与零跑汽车签署 3 年 100GWh 电池战略合作协"
+      }
+    },
+    {
+      "id": "rss-iwznss",
+      "title": "国补取消后的第一波新机引热议：荣耀、华为、vivo、iQOO、小米 REDMI 在列",
+      "summary": "IT之家 12 月 30 日消息，国家发展改革委、财政部于 12 月 28 日联合印发《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897 号），明确 2027 年“两新”政策继续实施，但消费品以旧换新的支持方向出现明显调整。据新闻联播解读，明年，冰箱、电视、手机等品类不再进入补贴范围。博主 @数码闲聊站 今日发文，爆料了国补取消之后的第一波新机名单，引发网友热议，相关讨论也登上微博热搜：荣耀 X90 Pro Max—— 超万级大电池抗摔机荣耀 Power3—— 超万级大电池户外性能机华为 nova17 系列 —— 万级大电池 / 阔直板vivo Y",
+      "source": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/049/764.htm",
+      "publishedAt": "2026-12-30",
+      "keywords": [],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "涉及企业": [
+          "小米",
+          "华为"
+        ],
+        "主要事件": "国补取消后的第一波新机引热议：荣耀、华为、vivo、iQOO"
+      }
+    },
+    {
+      "id": "rss-lp27si",
+      "title": "长城坦克 300 汽车全球销量官宣突破 60 万台，现款 19.98 万元起",
+      "summary": "IT之家 12 月 30 日消息，长城汽车坦克 SUV 官方微博今日宣布，坦克 300 汽车全球销量官宣突破 60 万台（数据来源：终端零售数）。据IT之家此前报道，现款长城坦克 300 已于今年 7 月 19 日正式上市，包括 Hi4-T / Hi4-Z 混动、汽油、柴油版，售价 19.98 万元起。该车的车头整体延续了现款方盒子造型与复古圆灯设计，但中网处的车标 Logo 改为了黑化的“TANK”英文标识。Hi4-T 版本配备非解耦四驱结构（电池布置在后备厢），配备 130kW 前电机 +37.1kWh 电池 + 电控分时四驱，WLTC 纯电续航 105km、WLTC 综合续航 913km",
+      "source": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/049/708.htm",
+      "publishedAt": "2026-12-30",
+      "keywords": [],
+      "category": "技术突破",
+      "importance": "high",
+      "tags": {
+        "主要事件": "长城坦克 300 汽车全球销量官宣突破 60 万台，现款 1"
+      }
+    },
+    {
+      "id": "rss-lpm0dv",
+      "title": "没有方向盘、踏板，特斯拉 Cybercab 首批私人车主评测出炉",
+      "summary": "IT之家 12 月 30 日消息，据《商业内幕》（Business Insider）当地时间 12 月 30 日报道，特斯拉新款无人驾驶出租车 Cybercab 正陆续交付给首批私人车主，与之伴随的早期评价则呈现出一定的两极分化。Cybercab 首位私人车主马特・霍尔姆（Matt Holm）于当地时间 12 月 23 日在得克萨斯州奥斯汀提到了这辆金色涂装的新车，此后他给出了大多正面的评价。身为房产经纪人兼奥斯汀特斯拉车主俱乐部主席的霍尔姆，已在 X 平台发布了约 50 条新车视频。根据其在俱乐部官网的简介，他自 2012 年购入首辆 Model S 起便是特斯拉的忠实拥趸。在一段乘坐 Cy",
+      "source": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/049/707.htm",
+      "publishedAt": "2026-12-30",
+      "keywords": [],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "涉及企业": [
+          "特斯拉"
+        ],
+        "主要事件": "没有方向盘、踏板，特斯拉 Cybercab 首批私人车主评测"
+      }
+    },
+    {
+      "id": "rss-lq5sz8",
+      "title": "雷克沙缪斯硬盘上手：极致超薄，iPhone 拍摄无感外录体验",
+      "summary": "2021 年，苹果首次为 iPhone 13 Pro 系列手机带来 ProRes 格式视频录制支持，随后的 5 年里，iPhone 对 ProRes 的格式支持也不断升级，从 1080P 到 4K，从 30fps 到 120fps，还塞进了 RAW 格式支持，可见苹果是真想把专业视频创作这活儿放进 iPhone 里。然而，苹果 ProRes 也是圈里出了名的“存储杀手”，画质确实顶，可体积也同样离谱。哪怕只拍最基础的 1080P/30fps ProRes 422，1 小时素材就能吃掉 66GB 手机空间。于是，给 iPhone 外挂移动硬盘逐渐流行起来，而今天我们要聊的这款雷克沙缪斯（Muse",
+      "source": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/049/706.htm",
+      "publishedAt": "2026-12-30",
+      "keywords": [],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "主要事件": "雷克沙缪斯硬盘上手：极致超薄，iPhone 拍摄无感外录体验"
+      }
+    },
+    {
+      "id": "rss-878mml",
+      "title": "高校学科大交叉时代，流行找搭子",
+      "summary": "本文来自微信公众号： 软科 ，作者：发现优质高等教育搞学科交叉多少需要一点想象力。如果说材料+能源、生物+化学、工商管理+应用经济、法学+、教育学+算是理所当然，几乎所有学科都在做的“AI+”也是意料之内，从学科大类上提出的医工交叉、医理交叉、医文交叉、农工交叉、文理交叉、文工交叉更是水到渠成的组合，但以下这些学科组合的出现还是让人忍不住多看两眼：计算机+中医学+中药学、生态学+公卫+民族学、法学+公卫、哲学+冶金工程、艺术学+应用经济学+网安、考古学+材料+土木、网安+数学+中国语言文学、体育学+力学+通信……乍一看有点别扭，再一看似乎有几分道理，有时看似“八竿子打不着”的组合反而能叉出意想",
+      "source": "虎嗅",
+      "sourceUrl": "https://www.huxiu.com/article/4918437.html?f=rss",
+      "publishedAt": "2026-12-30",
+      "keywords": [
+        "储能",
+        "氢能"
+      ],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "地点": "中国",
+        "主要事件": "高校学科大交叉时代，流行找搭子"
+      }
+    },
+    {
+      "id": "rss-gcqhnx",
+      "title": "BBA为保住中国市场还能牺牲多少身价？",
+      "summary": "本文来自微信公众号： 界面新闻 ，作者：王臻 周姝祺过去二十年，宝马、奔驰和奥迪在中国经营着一门全球汽车产业中难得的好生意。它们一度可以各自年销七八十万辆汽车，同时享有豪华汽车品牌的定价和利润水平。2027年，这三家德国汽车公司可能不得不决定，愿意放弃其中多少。维持中国市场的销售规模，需要它们进一步降低主力车型的售价。保住在全球市场建立起来的豪华品牌地位，则可能要接受一年少卖数十万辆汽车，以及随之而来的利润损失和业务收缩。在中国市场经历了近二十年的顺利扩张后，德国汽车公司一度有理由相信，新一轮电动汽车产品换代能够帮助它们同时保住这两项优势。此前BBA在中国丢失市场份额，很大程度上可以归咎于电动",
+      "source": "虎嗅",
+      "sourceUrl": "https://www.huxiu.com/article/4918404.html?f=rss",
+      "publishedAt": "2026-12-30",
+      "keywords": [],
+      "category": "市场动态",
+      "importance": "medium",
+      "tags": {
+        "地点": "中国、德国",
+        "涉及企业": [
+          "宝马",
+          "宝马",
+          "奔驰"
+        ],
+        "主要事件": "BBA为保住中国市场还能牺牲多少身价？"
+      }
+    },
+    {
+      "id": "rss-c313xr",
+      "title": "手机将正式退出国补",
+      "summary": "本文来自微信公众号： 大橘财经 ，作者：万肇生12月29日，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。2027年设备更新政策总体延续2026年支持内容，重点围绕民生改善、绿色低碳转型、产业升级和安全保障四个方面，支持住宅电梯及二次供水设施改造、教育医疗养老设备更新、车船新能源替代、工农业设备升级，以及消防救援、检验检测和生态环境监测设备更新等。发改委网站在消费品以旧换新方面，2027年政策将更加注重节能降碳、智能升级和民生保障，重点支持三大类别，包括新能源乘用车和新能源皮卡车的新购与换购、家庭安全节能及适老化改造和清洁机器人购置，以及北方地区“煤",
+      "source": "虎嗅",
+      "sourceUrl": "https://www.huxiu.com/article/4918402.html?f=rss",
+      "publishedAt": "2026-12-30",
+      "keywords": [],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "主要事件": "手机将正式退出国补"
+      }
+    },
+    {
+      "id": "rss-idg67c",
+      "title": "贾可：马拉松计时车上的车钥匙难题",
+      "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：|黄大路，作者：推动新汽车向前进2026年12月27日早晨7点半，海口日月广场。发令枪一响，跑在最前面的马拉松运动员就超过了计时车。担任计时车的是一辆智界RX。车顶上的计时屏已经开始走字，车却没有走。浩浩荡荡的队伍从它两边绕了过去。海口马拉松的组织者为“计时车故障”道了歉。第二天晚上，智界汽车董事长兼CEO郭锐在微博上解释，工作人员不熟悉卡片钥匙的操作方式。他最后说：“智界RX是完全没问题的！”这张卡片数字钥匙究竟怎么用？《汽车商业评论》找来这款车长达406页的使用说明书。翻到第69页才发现，这辆给运动员计时的汽车，原来也给司机计时。规则之乱运动员的",
+      "source": "虎嗅",
+      "sourceUrl": "https://www.huxiu.com/article/4918382.html?f=rss",
+      "publishedAt": "2026-12-30",
+      "keywords": [],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "时间": "2026年12月27",
+        "主要事件": "贾可：马拉松计时车上的车钥匙难题"
+      }
+    },
+    {
+      "id": "rss-1ojjpo",
+      "title": "燃油车退出、皮卡加入，2027年汽车“两新”补贴政策影响几何",
+      "summary": "本文来自微信公众号： 经观汽车 ，作者：周信12月29日，国家发改委、财政部发布《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897号），明确2027年汽车领域以旧换新政策主线转向“乘用车新能源替代”，补贴规则、覆盖范围出现明显调整。按照文件配套补助标准，个人消费者分三类情形享受补贴：报废个人名下乘用车、皮卡车，购置新能源乘用车、新能源皮卡车，按新车价税合计金额的12%补助，单车上限2万元；置换个人名下乘用车、皮卡车，购置对应新能源车型，按车价8%补助，单车上限1.5万元；直接新购新能源乘用车、新能源皮卡车，按车价6%补助，单车上限1.3万元。上述比例与",
+      "source": "虎嗅",
+      "sourceUrl": "https://www.huxiu.com/article/4918353.html?f=rss",
+      "publishedAt": "2026-12-30",
+      "keywords": [],
+      "category": "政策法规",
+      "importance": "high",
+      "tags": {
+        "主要事件": "燃油车退出、皮卡加入，2027年汽车“两新”补贴政策影响几何"
+      }
+    },
+    {
+      "id": "gn-c5r7hg",
+      "title": "推动独立储能、AIDC备电等多元发展！山东新型电池产业发展计划征求意见发布 - 世纪新能源网",
+      "summary": "推动独立储能、AIDC备电等多元发展！山东新型电池产业发展计划征求意见发布 世纪新能源网",
+      "source": "综合来源",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xYVJpSVJrQVNfQUZ1OUs2Uk1oWlgyMXQ1eTVRWVIyRVFyRU5zdVFLM3k0c0N5Zmg0Z09ERXFteGJsNHItRWdRaXVTQkZYdHZKc3BldA?oc=5",
+      "publishedAt": "2026-12-29",
+      "keywords": [
+        "锂电池材料"
+      ],
+      "category": "储能应用",
+      "importance": "medium",
+      "tags": {
+        "主要事件": "推动独立储能、AIDC备电等多元发展！山东新型电池产业发展计"
+      }
+    },
+    {
+      "id": "gn-guj13g",
+      "title": "国电投南通新能源公司守牢安全底线保发电 - 中国能源新闻网",
+      "summary": "国电投南通新能源公司守牢安全底线保发电 中国能源新闻网",
+      "source": "综合来源",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE10SHZHeUNMSG5DVDRRZFlwX0dBZEdYUmJiZ1hsQlpWd0dTaUpXWFNKUE4xbkR0aG5EZVllMXhGU05paGtvQ3Q1Uk5QcG8tNkVFdm5zdHdJaHV0UHRzV0dNSG9KUXQ0anBvZlFENWFubnNWdw?oc=5",
+      "publishedAt": "2026-12-29",
+      "keywords": [
+        "新能源事故"
+      ],
+      "category": "安全事件",
+      "importance": "high",
+      "tags": {
+        "地点": "中国",
+        "主要事件": "国电投南通新能源公司守牢安全底线保发电 - 中国能源新闻网"
+      }
+    },
+    {
+      "id": "gn-uqaz5v",
+      "title": "2026年新能源车售后还香吗？8年质保大限将至，3个维度说清谁家服务最稳+FAQ - 新浪网",
+      "summary": "2026年新能源车售后还香吗？8年质保大限将至，3个维度说清谁家服务最稳+FAQ 新浪网",
+      "source": "综合来源",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wQnA2MUpLTTlWS2RyY2xmNV9jaUpZckpNX2RQYVRuUVVNakpDYW5BaXZEQUprMmlmdmZpZlBMeHZPOXlRTlF3aHJLUHNaTGYtWnFZc2tMb1Z1TUN2NjFF?oc=5",
+      "publishedAt": "2026-12-29",
+      "keywords": [
+        "新能源事故"
+      ],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "主要事件": "2026年新能源车售后还香吗？8年质保大限将至，3个维度说清"
+      }
+    },
+    {
+      "id": "gn-ykeyt5",
+      "title": "一年两次！鹭岛氢能拿下新一轮融资！ - 世纪新能源网",
+      "summary": "一年两次！鹭岛氢能拿下新一轮融资！ 世纪新能源网",
+      "source": "综合来源",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DQ2RpTzVlQmV3ak4waDF0RFBVeEduVEpESzRyWGFzUWpGRmprSE04OU9zMFFyVjY0UDZZQWJPZ3hnZ0pja2s4MzFUQTRtdHpqX0dzWA?oc=5",
+      "publishedAt": "2026-12-29",
+      "keywords": [
+        "氢能"
+      ],
+      "category": "资本动态",
+      "importance": "medium",
+      "tags": {
+        "主要事件": "一年两次！鹭岛氢能拿下新一轮融资！ - 世纪新能源网"
+      }
+    },
     {
       "id": "gn-stdrug",
       "title": "北京房山，跑出200亿电池独角兽 - 21财经",
@@ -225,6 +587,41 @@
       "tags": {
         "地点": "韩国",
         "主要事件": "韩国发布人形机器人安全指南：满足条件可不设围栏与工人同空间协"
+      }
+    },
+    {
+      "id": "gn-odspra",
+      "title": "电车能一直快充吗？3个维度说透快充与寿命真相+FAQ - 新浪网",
+      "summary": "电车能一直快充吗？3个维度说透快充与寿命真相+FAQ 新浪网",
+      "source": "综合来源",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1leFpGNmJUY0lNa05NaG51T0E4ek1pMTM1S1hUR3BsNXlVQ0JZMzJSMF9haU9kekRncWdLMnlNNC1ZOU0xSHlwZGltR2xCQjBNU3hLU3FEY1liQnhHa0x3?oc=5",
+      "publishedAt": "2026-12-28",
+      "keywords": [
+        "快充技术"
+      ],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "主要事件": "电车能一直快充吗？3个维度说透快充与寿命真相+FAQ - 新"
+      }
+    },
+    {
+      "id": "gn-d12kyc",
+      "title": "储能「周事迹」：涉及阳光电源/瑞浦兰钧/海博思创/宁德时代/南网储能/派能/正泰/利星能/东方日升/亿兰科/汇川技术/迈格瑞能/驰库能源等！ - 国际储能网",
+      "summary": "储能「周事迹」：涉及阳光电源/瑞浦兰钧/海博思创/宁德时代/南网储能/派能/正泰/利星能/东方日升/亿兰科/汇川技术/迈格瑞能/驰库能源等！ 国际储能网",
+      "source": "综合来源",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zNjktX1dfWVVWXzhvUmFPbW5hQm5YYk8teVdfZXRzVlZLSU55anV0bjJiRkdJU1IzSzhNUU4ya3ZGaUxOa0VvRTBqVEppcktCU0tSWTg1aEVqVmNwMXJyakJB?oc=5",
+      "publishedAt": "2026-12-28",
+      "keywords": [
+        "储能"
+      ],
+      "category": "储能应用",
+      "importance": "medium",
+      "tags": {
+        "涉及企业": [
+          "宁德时代"
+        ],
+        "主要事件": "储能「周事迹」：涉及阳光电源/瑞浦兰钧/海博思创/宁德时代/"
       }
     },
     {
@@ -4993,6 +5390,22 @@
       "importance": "medium",
       "tags": {
         "主要事件": "仅 887.5g：七彩虹发布 Epoch Air 14 SE"
+      }
+    },
+    {
+      "id": "gn-vb8ke5",
+      "title": "项目去年产值超20亿元 以龙头带链条育集群 五年后，天赐何以追投宜昌 - 三峡宜昌网",
+      "summary": "项目去年产值超20亿元 以龙头带链条育集群 五年后，天赐何以追投宜昌 三峡宜昌网",
+      "source": "综合来源",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HWTdiRGxEUElnd1dFMXdMTG5fZTdOSVM2Uk5fMHZKbGdzNDFweHc5S1JVTjhyTk5zckRGVW5iVDIzdThYTlV0UEdBVm9qWUlLX21xejJmTU1zQVZxR096eWlvMk8?oc=5",
+      "publishedAt": "2026-12-10",
+      "keywords": [
+        "锂电池材料"
+      ],
+      "category": "行业资讯",
+      "importance": "medium",
+      "tags": {
+        "主要事件": "项目去年产值超20亿元 以龙头带链条育集群 五年后，天赐何以"
       }
     },
     {
